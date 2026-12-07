@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "back4app": {
+      "type": "http",
+      "url": "https://mcp.back4app.com/mcp"
+    }
+  }
+}
